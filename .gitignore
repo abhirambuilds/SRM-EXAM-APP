@@ -1,0 +1,17 @@
+# Ignore everything by default
+/*
+
+# Allow folders
+!/assets/
+!/lib/
+!/demo/
+
+# Allow specific files
+!/README.md
+!/pubspec.yaml
+!/.gitignore
+
+# Sub-folder ignore rules (allow everything inside allowed folders)
+!/assets/**
+!/lib/**
+!/demo/**
