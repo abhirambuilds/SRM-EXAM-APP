@@ -10,9 +10,9 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Supabase.initialize(
-    url: 'https://otvvuavxksjrmxheifyo.supabase.co',
+    url: '',
     anonKey:
-        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im90dnZ1YXZ4a3Nqcm14aGVpZnlvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU1NDk1NjAsImV4cCI6MjA4MTEyNTU2MH0.FuuALMTDV8CfzTU6JWQGdAnGKzFke_4c2O5QVQtDsF8',
+        '',
   );
 
   await SystemChrome.setPreferredOrientations([
